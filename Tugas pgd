@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>uma</title>
+
+<style>
+body{
+    font-family: Arial;
+    background:#f2f2f2;
+}
+
+.box{
+    background:white;
+    padding:15px;
+    margin:15px;
+    border-radius:10px;
+    box-shadow:0 0 5px gray;
+}
+
+h2{
+    color:#444;
+}
+
+p{
+    color:#222;
+}
+</style>
+
+</head>
+<body>
+
+<?php
+
+echo "<div class='box'>";
+echo "<h2>1. Kondisi Positif</h2>";
+
+$hero_power = "tidak dipick";
+
+if($hero_power == "tidak dipick"){
+    echo "<p>Saya akan pick Haya dan kemungkinan besar menang</p>";
+}
+echo "</div>";
+
+
+
+echo "<div class='box'>";
+echo "<h2>2. Kondisi Negatif</h2>";
+
+$kondisi_awal = "late race";
+
+if($kondisi_awal == "late race" || $kondisi_awal == "rushed"){
+    echo "<p>Kemungkinan kecil Uma saya menang</p>";
+}
+echo "</div>";
+
+
+
+echo "<div class='box'>";
+echo "<h2>3. Dua Kondisi</h2>";
+
+$kasih = "ya";
+
+if($kasih == "ya"){
+    echo "<p>Saya hanya mendapat 20% THR untuk jajan</p>";
+}else {
+    echo "<p>Saya mendapat 100% THR untuk jajan</p>";
+}
+echo "</div>";
+
+
+
+echo "<div class='box'>";
+echo "<h2>4. Lebih dari 2 Kondisi</h2>";
+
+$kondisi = "serius";
+
+if($kondisi == "have fun"){
+    echo "<p>Saya pick Heino</p>";
+}
+elseif($kondisi == "coba hero"){
+    echo "<p>Saya pick Nuwa</p>";
+}
+elseif($kondisi == "troll"){
+    echo "<p>Saya pick Haji Liang</p>";
+}
+elseif($kondisi == "sedikit serius"){
+    echo "<p>Saya pick Daji</p>";
+}
+elseif($kondisi == "serius"){
+    echo "<p>Saya pick Haya</p>";
+}
+
+echo "</div>";
+
+
+
+echo "<div class='box'>";
+echo "<h2>5. Variabel Bersarang</h2>";
+
+$hero = "allesio";
+
+if($hero == "allesio"){
+
+    $tipe = "burst";
+
+    if($tipe == "burst"){
+        echo "<p>Teman saya kemungkinan besar jadi beban</p>";
+    }
+    elseif($tipe == "mm burst"){
+        echo "<p>Teman saya menggendong team di early sampai mid game</p>";
+    }
+    elseif($tipe == "mm dps"){
+        echo "<p>Teman saya menggendong team di mid sampai late game</p>";
+    }
+
+}
+
+echo "</div>";
+
+
+
+echo "<div class='box'>";
+echo "<h2>6. Syarat dan Variabel</h2>";
+
+$kondisi = "sehat";
+$stamina = "ada";
+
+if($kondisi == "sehat" && $stamina == "ada"){
+    echo "<p>Bisa melakukan petualangan</p>";
+}
+else{
+    echo "<p>Tidak bisa melakukan petualangan</p>";
+}
+
+echo "</div>";
+
+
+
+echo "<div class='box'>";
+echo "<h2>7. Variabel Jarak</h2>";
+
+$jarak = "long";
+
+if($jarak == "medium"){
+    echo "<p>Pakai Agnes Tachyon atau Symboly Rudolf</p>";
+}
+elseif($jarak == "long"){
+    echo "<p>Pakai Manhattan Cafe atau Gold Ship</p>";
+}
+
+echo "</div>";
+
+
+
+
+?>
+
+</body>
+</html>
